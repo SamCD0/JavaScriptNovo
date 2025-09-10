@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="meuCanvas" width="500" height="500" style="border: 5px solid black;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("meuCanvas")
+        const ctx = canvas.getContext("2d")
+        ctx.fillStyle = "green" 
+        ctx.fillRect(50,50,50,50)
+//-----------------------------
+        ctx.beginPath()
+        ctx.arc(200,100,30,0,2*Math.PI)
+        ctx.fillStyle = "red"
+        ctx.fill() 
+//------------------------------
+         ctx.clearRect(25,25,50,50)
+//------------------------------
+ctx.beginPath()
+        ctx.arc(300,150,50,0,2*Math.PI)
+        ctx.fillStyle = "yellow"
+        ctx.fill() 
+ctx.beginPath()
+        ctx.arc(270,140,10,0,2*Math.PI)
+        ctx.fillStyle = "black"
+        ctx.fill()
+ctx.beginPath()
+        ctx.arc(330,140,10,0,2*Math.PI)
+        ctx.fillStyle = "black"
+        ctx.fill()
+ctx.beginPath()
+        ctx.fillStyle = "black"
+        ctx.fillRect(290,175,30,10)
+ctx.beginPath()
+        ctx.fillStyle = "black"
+        ctx.fillRect(280,165,10,10)
+ctx.beginPath()
+        ctx.fillStyle = "black"
+        ctx.fillRect(320,165,10,10)
+//---------------------------------
+ctx.beginPath()
+        ctx.fillStyle = "brown"
+        ctx.fillRect(240,390,100,100)
+ctx.beginPath()
+        ctx.moveTo(240, 390)
+        ctx.lineTo(290,300)
+        ctx.lineTo(340, 390)
+        ctx.closePath()
+        ctx.fillStyle = "beige"
+        ctx.fill()
+ctx.beginPath()
+        ctx.fillStyle = "black"
+        ctx.fillRect(280,450,20,40)
+//---------------------------------
+        ctx.fillStyle = "green" 
+        ctx.fillRect(50,200,150,100)
+ctx.beginPath()
+        ctx.arc(125,250,30,0,2*Math.PI)
+        ctx.fillStyle = "red"
+        ctx.fill()
+</script>
